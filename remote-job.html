@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OPearl — বাসায় বসে রিমোট কাজ | Remote Job</title>
+  <meta name="description" content="AI আর রোবটকে শেখানোর ডেটা কালেকশনের পেইড রিমোট কাজ, iPhone 12 বা তার পরের মডেল লাগবে। Paid remote data collection work from home with an iPhone 12 or later.">
+  <meta name="theme-color" content="#2e8b57">
+  <link rel="icon" href="https://opearl.jp/assets/img/opearl-mark.png">
+  <meta property="og:title" content="OPearl — Paid remote work from home">
+  <meta property="og:description" content="AI আর রোবটকে শেখানোর ডেটা কালেকশনের পেইড রিমোট কাজ। Paid remote data collection work with an iPhone 12 or later.">
+  <meta property="og:image" content="https://opearl.jp/assets/img/og-application.png?v=2">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="OPearl">
+  <meta property="og:url" content="https://opearl.jp/remote-job.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="OPearl — Paid remote work from home">
+  <meta name="twitter:description" content="AI আর রোবটকে শেখানোর ডেটা কালেকশনের পেইড রিমোট কাজ। Paid remote data collection work with an iPhone 12 or later.">
+  <meta name="twitter:image" content="https://opearl.jp/assets/img/og-application.png?v=2">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=BBH+Bogle&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --brand: #2e8b57; --brand-600: #237347; --brand-400: #4fbf83;
+      --brand-50: #ecf7f0; --brand-100: #d5eedf;
+      --bg: #f3f6f4; --surface: #ffffff; --surface-2: #f7f9f8;
+      --text: #0f1a14; --muted: #5f6e66; --border: #e2e8e4; --border-strong: #cfd8d2;
+      --error: #c4320a; --ring: rgba(46, 139, 87, .22);
+      --shadow: 0 1px 2px rgba(16, 40, 28, .04), 0 24px 60px -24px rgba(16, 40, 28, .28);
+      --radius: 22px;
+      color-scheme: light;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --brand: #4fbf83; --brand-600: #3fa86f; --brand-400: #7dd8a6;
+        --brand-50: #11261a; --brand-100: #183524;
+        --bg: #080d0a; --surface: #111814; --surface-2: #0c120e;
+        --text: #e8efea; --muted: #94a39a; --border: #1f2b24; --border-strong: #2c3a32;
+        --error: #ff8a65; --ring: rgba(79, 191, 131, .25);
+        --shadow: 0 24px 60px -24px rgba(0, 0, 0, .7);
+        color-scheme: dark; /* native controls (date picker icon + calendar, selects, scrollbars) follow the theme */
+      }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text); line-height: 1.6;
+      font-family: 'Plus Jakarta Sans', 'Hind Siliguri', 'Noto Sans JP', system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    html[lang="ja"] body { font-family: 'Plus Jakarta Sans', 'Noto Sans JP', 'Hind Siliguri', system-ui, sans-serif; }
+    [hidden] { display: none !important; }
+
+    /* ---------- Header ---------- */
+    .nav {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(255, 255, 255, .85); backdrop-filter: saturate(180%) blur(14px);
+      -webkit-backdrop-filter: saturate(180%) blur(14px);
+      border-bottom: 1px solid rgba(15, 26, 20, .06);
+    }
+    .nav-inner { max-width: 1040px; margin: 0 auto; padding: 10px 16px;
+                 display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .brands { display: flex; align-items: center; gap: 16px; min-width: 0; }
+    /* ACS leads the header; OPearl follows as the smaller, secondary mark */
+    .logo img { height: 22px; width: auto; display: block; }
+    .brand-sep { width: 1px; height: 32px; background: rgba(15, 26, 20, .18); flex: none; }
+    .partner { height: 54px; display: flex; flex-direction: column; align-items: center;
+               justify-content: space-between; flex: none; }
+    .partner img { height: 40px; width: auto; display: block; }
+    .partner span i { font-style: normal; }
+    .partner span { font-family: 'BBH Bogle', 'Plus Jakarta Sans', sans-serif; font-weight: 400;
+                    font-size: 15px; line-height: 11px; text-transform: uppercase;
+                    color: #2b2f36;
+                    /* spread the letters across exactly the ACS logo's width */
+                    display: flex; justify-content: space-between;
+                    width: 0; min-width: 100%; }
+    @media (max-width: 480px) {
+      .nav-inner { padding: 10px 12px; gap: 8px; }
+      .brands { gap: 9px; }
+      .logo img { height: 15px; }
+      .brand-sep { height: 24px; }
+      .partner { height: 38px; }
+      .partner img { height: 28px; }
+      .partner span { font-size: 11px; line-height: 8px; }
+      .seg button { padding: 7px 8px; font-size: .76rem; }
+    }
+    .seg { display: inline-flex; padding: 4px; gap: 2px; border-radius: 999px; background: #eef2ef; }
+    .seg button {
+      border: 0; background: transparent; color: #33423a; cursor: pointer;
+      font: 600 .82rem/1 inherit; font-family: inherit; padding: 8px 12px; border-radius: 999px; white-space: nowrap;
+      transition: background .2s, color .2s, box-shadow .2s;
+    }
+    .seg button[aria-pressed="true"] { background: #fff; color: #1d6b42; box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+
+    /* ---------- Hero ---------- */
+    .hero {
+      position: relative; overflow: hidden; color: #fff;
+      background:
+        radial-gradient(600px 300px at 85% -10%, rgba(125, 216, 166, .55), transparent 60%),
+        radial-gradient(500px 260px at -10% 110%, rgba(16, 64, 38, .65), transparent 60%),
+        linear-gradient(135deg, #17583a 0%, #2e8b57 55%, #3aa56d 100%);
+      padding: 44px 16px 108px;
+    }
+    .hero::after {
+      content: ''; position: absolute; inset: 0; pointer-events: none; opacity: .14;
+      background-image: radial-gradient(rgba(255,255,255,.9) 1px, transparent 1px);
+      background-size: 22px 22px;
+      mask-image: linear-gradient(to bottom, #000, transparent 85%);
+      -webkit-mask-image: linear-gradient(to bottom, #000, transparent 85%);
+    }
+    .hero-inner { position: relative; z-index: 1; max-width: 720px; margin: 0 auto; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px; font-size: .8rem; font-weight: 600;
+      padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,.14);
+      border: 1px solid rgba(255,255,255,.22); letter-spacing: .02em;
+    }
+    .eyebrow .dot { width: 7px; height: 7px; border-radius: 50%; background: #b7f5d1; box-shadow: 0 0 0 4px rgba(183,245,209,.25); }
+    .hero h1 { font-size: clamp(1.9rem, 5.5vw, 2.7rem); line-height: 1.18; margin: 16px 0 10px; font-weight: 800; letter-spacing: -.02em; }
+    .hero p { margin: 0; font-size: 1.05rem; opacity: .9; max-width: 560px; }
+    .perks { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 22px; font-size: .9rem; opacity: .95; }
+    .perks span { display: inline-flex; align-items: center; gap: 7px; }
+    .perks svg { width: 17px; height: 17px; flex: none; }
+
+    /* ---------- Card ---------- */
+    .shell { max-width: 720px; margin: -76px auto 0; padding: 0 16px 40px; position: relative; z-index: 2; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); }
+    .card-head { padding: 22px 24px 0; }
+    .card-body { padding: 8px 24px 24px; }
+    @media (max-width: 520px) { .card-head { padding: 18px 18px 0; } .card-body { padding: 6px 18px 20px; } }
+
+    /* Stepper */
+    .stepper { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; list-style: none; margin: 0; padding: 0; }
+    .stepper li { display: flex; flex-direction: column; gap: 8px; font-size: .78rem; font-weight: 600; color: var(--muted); cursor: default; }
+    .stepper li .bar { height: 5px; border-radius: 99px; background: var(--border); overflow: hidden; position: relative; }
+    .stepper li .bar::after { content: ''; position: absolute; inset: 0; width: 0; background: var(--brand); border-radius: inherit; transition: width .45s cubic-bezier(.2,.8,.2,1); }
+    .stepper li.done .bar::after, .stepper li.active .bar::after { width: 100%; }
+    .stepper li.active { color: var(--text); }
+    .stepper li.done { color: var(--brand); cursor: pointer; }
+    .stepper .num { font-variant-numeric: tabular-nums; opacity: .7; margin-right: 4px; }
+    @media (max-width: 520px) { .stepper .lbl { display: none; } .stepper li.active .lbl { display: inline; } }
+
+    .step-title { font-size: 1.35rem; font-weight: 700; margin: 22px 0 4px; letter-spacing: -.01em; }
+    .step-sub { color: var(--muted); margin: 0 0 18px; font-size: .95rem; }
+    .step { animation: rise .35s cubic-bezier(.2,.8,.2,1); }
+    @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+    /* Job tiles */
+    .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    @media (max-width: 560px) { .tiles { grid-template-columns: 1fr; } }
+    .tile {
+      position: relative; display: flex; gap: 14px; align-items: flex-start; cursor: pointer;
+      padding: 16px 42px 16px 16px; border-radius: 16px; border: 1.5px solid var(--border); background: var(--surface-2);
+      transition: border-color .18s, background .18s, transform .18s, box-shadow .18s;
+    }
+    .tile:hover { border-color: var(--border-strong); transform: translateY(-1px); }
+    .tile input { position: absolute; opacity: 0; pointer-events: none; }
+    .tile .flag { font-size: 1.7rem; line-height: 1; width: 44px; height: 44px; flex: none; display: grid; place-items: center;
+                  border-radius: 12px; background: var(--surface); border: 1px solid var(--border); }
+    .tile .tt { font-weight: 700; font-size: .98rem; line-height: 1.35; }
+    .tile .td { color: var(--muted); font-size: .84rem; margin-top: 2px; line-height: 1.45; }
+    .tile .tick { position: absolute; top: 12px; right: 12px; width: 22px; height: 22px; border-radius: 50%;
+                  border: 1.5px solid var(--border-strong); display: grid; place-items: center; transition: all .18s; }
+    .tile .tick svg { width: 13px; height: 13px; opacity: 0; color: #fff; }
+    .tile:has(input:checked) { border-color: var(--brand); background: var(--brand-50); box-shadow: 0 0 0 4px var(--ring); }
+    .tile:has(input:checked) .tick { background: var(--brand); border-color: var(--brand); }
+    .tile:has(input:checked) .tick svg { opacity: 1; }
+    .tile:has(input:focus-visible) { outline: 2px solid var(--brand); outline-offset: 2px; }
+    .tile.full { grid-column: 1 / -1; }
+    /* Track picker: 2 x 2 on every screen size */
+    .tracks { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    button.tile { font: inherit; color: inherit; text-align: left; width: 100%; }
+    .tile.track { flex-direction: column; gap: 10px; padding: 16px; }
+    @media (max-width: 420px) { .tile.track { padding: 14px 12px; } .tile.track .tt { font-size: .92rem; } .tile.track .td { font-size: .78rem; } }
+    .pick-head { display: flex; align-items: center; gap: 12px; margin: 22px 0 18px; }
+    .pick-head .flag { font-size: 1.6rem; line-height: 1; width: 48px; height: 48px; flex: none; display: grid; place-items: center;
+                       border-radius: 14px; background: var(--brand-50); border: 1px solid var(--border); }
+    .pick-head .step-title { margin: 0 0 2px; }
+    .pick-head .step-sub { margin: 0; }
+    .group-lbl { margin: 22px 0 10px; font-size: .76rem; font-weight: 700; letter-spacing: .08em;
+                 text-transform: uppercase; color: var(--muted); }
+    .step-sub + .group-lbl { margin-top: 4px; }
+    .view { animation: rise .35s cubic-bezier(.2,.8,.2,1); }
+
+    /* Scope overview */
+    .ov-head { display: flex; gap: 14px; align-items: center; margin: 22px 0 6px; }
+    .ov-head .flag { font-size: 2rem; line-height: 1; width: 56px; height: 56px; flex: none; display: grid; place-items: center;
+                     border-radius: 14px; background: var(--brand-50); border: 1px solid var(--border); }
+    .ov-head .step-title { margin: 0 0 2px; }
+    .ov-head .step-sub { margin: 0; }
+    .ov-sec { margin-top: 18px; }
+    .ov-sec h3 { margin: 0 0 8px; font-size: .76rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+    .ov-sec p { margin: 0; line-height: 1.6; }
+    .ov-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px; }
+    .fact { padding: 12px 14px; border-radius: 12px; background: var(--brand-50); }
+    .fact span { display: block; font-size: .8rem; color: var(--muted); font-weight: 600; margin-bottom: 3px; }
+    .fact b { display: block; color: var(--brand); font-weight: 700; font-size: .95rem; line-height: 1.45; }    .ov-notes li { color: var(--muted); font-size: .92rem; }
+    .ov-list.ov-notes li::before { background-image: none; background-color: var(--border-strong); width: 6px; height: 6px; margin: 9px 6px 0; }
+    .ov-asof { margin: 18px 0 0; font-size: .78rem; color: var(--muted); font-style: italic; }
+    .ov-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .ov-tags span { padding: 7px 12px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface-2); font-size: .88rem; font-weight: 600; }
+    .ov-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+    .ov-list li { display: flex; gap: 10px; align-items: flex-start; line-height: 1.5; }
+    .ov-list li::before { content: ''; flex: none; width: 18px; height: 18px; margin-top: 2px; border-radius: 50%; background: var(--brand-100)
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232e8b57' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center / 11px no-repeat; }
+    .ov-soon { margin-top: 18px; padding: 14px 16px; border-radius: 14px; background: var(--surface-2); border: 1.5px dashed var(--border-strong);
+               color: var(--muted); font-size: .92rem; }
+    .ov-cta { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 24px; }
+    @media (max-width: 560px) { .ov-cta { grid-template-columns: 1fr; } }
+    .seminar .ov-cta { grid-template-columns: 1fr; }
+    .btn-outline { background: var(--surface); color: var(--brand); box-shadow: inset 0 0 0 1.5px var(--brand); }
+    .btn-outline:hover { background: var(--brand-50); }
+
+    /* Fields */
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; }
+    @media (max-width: 560px) { .grid { grid-template-columns: 1fr; } }
+    .field { margin-bottom: 16px; }
+    .field.span { grid-column: 1 / -1; }
+    .lbl-row { display: flex; align-items: baseline; gap: 6px; margin-bottom: 7px; font-weight: 600; font-size: .92rem; }
+    .lbl-row small { color: var(--muted); font-weight: 500; font-size: .8rem; }
+    .req .lbl-row > span:first-child::after { content: ' *'; color: var(--error); }
+    input[type=text], input:not([type]), input[type=tel], input[type=email], input[type=date], input[type=month], input[type=number], select, textarea {
+      width: 100%; font: inherit; font-size: 1rem; color: var(--text);
+      background: var(--surface-2); border: 1.5px solid var(--border); border-radius: 12px;
+      padding: 12px 14px; min-height: 50px; transition: border-color .15s, box-shadow .15s, background .15s;
+      appearance: none; -webkit-appearance: none;
+    }
+    select {
+      padding-right: 40px; cursor: pointer;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%235f6e66' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m4 6 4 4 4-4'/%3E%3C/svg%3E");
+      background-repeat: no-repeat; background-position: right 14px center;
+    }
+    textarea { min-height: 110px; resize: vertical; }
+    /* District combobox: suggestions open right under the field, same width */
+    .combo { position: relative; }
+    .combo-list { position: absolute; left: 0; right: 0; z-index: 20; margin: 6px 0 0; padding: 6px; list-style: none;
+                  max-height: 264px; overflow-y: auto; overscroll-behavior: contain;
+                  background: var(--surface); border: 1.5px solid var(--border); border-radius: 12px; box-shadow: var(--shadow); }
+    .combo-list li { display: flex; justify-content: space-between; gap: 12px; padding: 10px 12px; border-radius: 8px; cursor: pointer; }
+    .combo-list li small { color: var(--muted); font-size: .9rem; }
+    .combo-list li[aria-selected="true"] { background: var(--brand-50); color: var(--brand); }
+    @media (hover: hover) { .combo-list li:hover { background: var(--brand-50); } }
+    input:hover, select:hover, textarea:hover { border-color: var(--border-strong); }
+    input:focus, select:focus, textarea:focus { outline: none; border-color: var(--brand); background: var(--surface); box-shadow: 0 0 0 4px var(--ring); }
+    .touched :invalid { border-color: var(--error); }
+    ::placeholder { color: var(--muted); opacity: .7; }
+
+    /* Chips */
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chips label {
+      position: relative; cursor: pointer; padding: 10px 16px; border-radius: 999px; font-weight: 600; font-size: .92rem;
+      border: 1.5px solid var(--border); background: var(--surface-2); transition: all .15s; user-select: none;
+    }
+    .chips label:hover { border-color: var(--border-strong); }
+    .chips input { position: absolute; opacity: 0; pointer-events: none; }
+    .chips label:has(input:checked) { background: var(--brand); border-color: var(--brand); color: #fff; }
+    .chips label:has(input:focus-visible) { box-shadow: 0 0 0 4px var(--ring); }
+
+    /* Conditional block */
+    .extra { border-left: 3px solid var(--brand); padding: 2px 0 2px 14px; margin: 4px 0 16px; animation: rise .3s ease; }
+    .extra .field { margin-bottom: 0; }
+    .extra > * + * { margin-top: 14px; }
+    .extra .grid { gap: 14px; }
+
+    /* Option cards with a one-line explanation (English level) */
+    .opts { display: grid; gap: 8px; }
+    .opts label { position: relative; display: flex; cursor: pointer; padding: 12px 44px 12px 14px; border-radius: 14px;
+                  border: 1.5px solid var(--border); background: var(--surface-2); transition: border-color .15s, background .15s; }
+    .opts label:hover { border-color: var(--border-strong); }
+    .opts input { position: absolute; opacity: 0; pointer-events: none; }
+    .opts .ot { display: block; font-weight: 700; font-size: .95rem; }
+    .opts .od { display: block; color: var(--muted); font-size: .85rem; line-height: 1.45; margin-top: 2px; }
+    .opts .tick { position: absolute; top: 50%; right: 14px; transform: translateY(-50%); width: 22px; height: 22px; border-radius: 50%;
+                  border: 1.5px solid var(--border-strong); display: grid; place-items: center; }
+    .opts .tick svg { width: 13px; height: 13px; opacity: 0; color: #fff; }
+    .opts label:has(input:checked) { border-color: var(--brand); background: var(--brand-50); }
+    .opts label:has(input:checked) .tick { background: var(--brand); border-color: var(--brand); }
+    .opts label:has(input:checked) .tick svg { opacity: 1; }
+    .opts label:has(input:focus-visible) { box-shadow: 0 0 0 4px var(--ring); }
+
+    /* Dropzone */
+    .drop {
+      display: flex; align-items: center; gap: 14px; padding: 16px; cursor: pointer;
+      border: 1.5px dashed var(--border-strong); border-radius: 14px; background: var(--surface-2); transition: all .15s;
+    }
+    .drop:hover, .drop.has { border-color: var(--brand); background: var(--brand-50); }
+    .drop input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+    .touched .drop:has(input:invalid) { border-color: var(--error); }
+    .drop .ico { width: 42px; height: 42px; border-radius: 12px; background: var(--brand-100); color: var(--brand); display: grid; place-items: center; flex: none; }
+    .drop .ico svg { width: 20px; height: 20px; }
+    .drop .dt { font-weight: 600; font-size: .95rem; word-break: break-all; }
+    .drop .dd { color: var(--muted); font-size: .82rem; }
+
+    /* Consent */
+    .consent { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border-radius: 14px; background: var(--surface-2); border: 1.5px solid var(--border); cursor: pointer; font-size: .92rem; }
+    .consent input { width: 20px; height: 20px; margin: 2px 0 0; accent-color: var(--brand); flex: none; }
+
+    /* Actions */
+    .actions { display: flex; gap: 10px; align-items: center; margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--border); }
+    .actions .spacer { flex: 1; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px; cursor: pointer;
+      border-radius: 999px; padding: 13px 22px; font: inherit; font-weight: 700; font-size: 1rem; border: 0;
+      transition: transform .12s, background .15s, box-shadow .15s, opacity .15s;
+    }
+    .btn:active { transform: scale(.98); }
+    .btn svg { width: 18px; height: 18px; }
+    .btn-primary { background: var(--brand); color: #fff; box-shadow: 0 8px 20px -8px rgba(46,139,87,.7); min-width: 150px; }
+    .btn-primary:hover { background: var(--brand-600); }
+    .btn-ghost { background: transparent; color: var(--muted); padding-inline: 14px; }
+    .btn-ghost:hover { color: var(--text); background: var(--surface-2); }
+    .btn:disabled { opacity: .65; cursor: wait; }
+    .spin { width: 18px; height: 18px; border-radius: 50%; border: 2.5px solid rgba(255,255,255,.4); border-top-color: #fff; animation: spin .7s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @media (max-width: 520px) { .btn-primary { flex: 1; } }
+
+    .msg { display: flex; gap: 10px; align-items: flex-start; margin-top: 14px; padding: 12px 14px; border-radius: 12px;
+           background: color-mix(in srgb, var(--error) 10%, transparent); color: var(--error); font-weight: 500; font-size: .92rem; }
+    .msg svg { width: 18px; height: 18px; flex: none; margin-top: 2px; }
+
+    /* Success */
+    .success { text-align: center; padding: 44px 24px 36px; }
+    .success .badge { width: 76px; height: 76px; margin: 0 auto 18px; border-radius: 50%; display: grid; place-items: center;
+                      background: var(--brand); color: #fff; box-shadow: 0 0 0 10px var(--brand-50), 0 16px 40px -12px rgba(46,139,87,.7);
+                      animation: pop .5s cubic-bezier(.2,1.4,.4,1); }
+    .success .badge svg { width: 36px; height: 36px; }
+    @keyframes pop { from { transform: scale(.4); opacity: 0; } to { transform: none; opacity: 1; } }
+    .success h2 { margin: 0 0 6px; font-size: 1.5rem; letter-spacing: -.01em; }
+    .success .note { color: var(--muted); margin: 0 auto; max-width: 420px; }
+    .ref-box { display: inline-flex; align-items: center; gap: 10px; margin: 22px 0; padding: 8px 8px 8px 18px;
+               border-radius: 999px; border: 1.5px dashed var(--brand); background: var(--brand-50); }
+    .ref-box .lbl { font-size: .78rem; color: var(--muted); font-weight: 600; }
+    .ref-box .ref { font-weight: 800; font-size: 1.15rem; letter-spacing: .04em; color: var(--brand); font-variant-numeric: tabular-nums; }
+    .ref-box button { border: 0; background: var(--brand); color: #fff; font: inherit; font-weight: 600; font-size: .82rem;
+                      padding: 8px 14px; border-radius: 999px; cursor: pointer; }
+
+    footer { text-align: center; color: var(--muted); font-size: .82rem; padding: 6px 16px 34px; }
+    footer a { color: inherit; text-decoration: none; font-weight: 600; }
+    footer a:hover { color: var(--brand); }
+
+
+    /* ---------- Motion & interaction polish ---------- */
+    body {
+      background:
+        radial-gradient(900px 520px at 105% 38%, color-mix(in srgb, var(--brand) 8%, transparent), transparent 62%),
+        radial-gradient(700px 480px at -10% 80%, color-mix(in srgb, var(--brand) 6%, transparent), transparent 60%),
+        var(--bg);
+    }
+    @keyframes riseBig { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+    @keyframes slideFwd { from { opacity: 0; transform: translateX(28px); } to { opacity: 1; transform: none; } }
+    @keyframes slideBack { from { opacity: 0; transform: translateX(-28px); } to { opacity: 1; transform: none; } }
+    @keyframes shake { 20% { transform: translateX(-6px); } 40% { transform: translateX(5px); } 60% { transform: translateX(-3px); } 80% { transform: translateX(2px); } }
+    @keyframes shine { 60%, 100% { transform: translateX(100%); } }
+    @keyframes pulse { 0%, 100% { box-shadow: 0 0 0 4px rgba(183,245,209,.25); } 50% { box-shadow: 0 0 0 9px rgba(183,245,209,0); } }
+    @keyframes chipPop { 40% { transform: scale(1.07); } }
+    @keyframes ring { from { transform: scale(1); opacity: .7; } to { transform: scale(1.9); opacity: 0; } }
+    @keyframes drift1 { to { transform: translate(-70px, 50px) scale(1.15); } }
+    @keyframes drift2 { to { transform: translate(80px, -40px) scale(1.2); } }
+    @keyframes drift3 { to { transform: translate(-60px, 30px) scale(.85); } }
+    @keyframes confetti {
+      0% { opacity: 1; transform: none; }
+      55% { opacity: 1; transform: translate(var(--x), var(--y)) rotate(var(--r)); }
+      100% { opacity: 0; transform: translate(calc(var(--x) * 1.15), calc(var(--y) + 170px)) rotate(calc(var(--r) * 1.6)); }
+    }
+
+    /* Hero: drifting glow, staggered entrance */
+    .orb { position: absolute; border-radius: 50%; filter: blur(48px); pointer-events: none; will-change: transform; }
+    .orb.o1 { width: 340px; height: 340px; right: -90px; top: -130px; background: #8fe3b5; opacity: .5; animation: drift1 16s ease-in-out infinite alternate; }
+    .orb.o2 { width: 300px; height: 300px; left: -110px; bottom: -110px; background: #0f4a2c; opacity: .6; animation: drift2 20s ease-in-out infinite alternate; }
+    .orb.o3 { width: 180px; height: 180px; left: 52%; top: 34%; background: #d6f7a8; opacity: .2; animation: drift3 24s ease-in-out infinite alternate; }
+    .hero-inner > * { animation: riseBig .65s cubic-bezier(.2,.8,.2,1) backwards; }
+    .hero-inner > :nth-child(2) { animation-delay: .08s; }
+    .hero-inner > :nth-child(3) { animation-delay: .16s; }
+    .hero-inner > :nth-child(4) { animation-delay: .24s; }
+    .eyebrow { backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+    .eyebrow .dot { animation: pulse 2.2s ease-in-out infinite; }
+    .perks svg { width: 20px; height: 20px; padding: 4px; border-radius: 50%; background: rgba(255,255,255,.18); }
+    .card { animation: riseBig .7s cubic-bezier(.2,.8,.2,1) .18s backwards; }
+    .card-body { overflow-x: clip; }
+
+    /* Stepper */
+    .stepper li { transition: color .25s; }
+    .stepper li .bar::after { background: linear-gradient(90deg, var(--brand-400), var(--brand)); }
+    .stepper li.active .bar::before {
+      content: ''; position: absolute; inset: 0; z-index: 1; transform: translateX(-100%);
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,.7), transparent);
+      animation: shine 2.4s ease-in-out .6s infinite;
+    }
+    .stepper li.done .num { font-size: 0; opacity: 1; }
+    .stepper li.done .num::before { content: '✓'; font-size: .78rem; }
+    .stepper li.done:hover { color: var(--brand-600); }
+
+    /* Step changes slide in the direction of travel */
+    .step[data-step="0"] { animation: none; }
+    [data-dir="fwd"] .step, [data-dir="fwd"] .view { animation-name: slideFwd; }
+    [data-dir="back"] .step, [data-dir="back"] .view { animation-name: slideBack; }
+
+    /* Tiles: staggered entrance, pointer spotlight, lift */
+    .group-lbl { display: flex; align-items: center; gap: 8px; }
+    .group-lbl .gi { font-size: 1rem; letter-spacing: 0; }
+    .group-lbl::after { content: ''; flex: 1; height: 1px; background: var(--border); }
+    .tile { animation: rise .45s cubic-bezier(.2,.8,.2,1) backwards; }
+    .tile:nth-child(2) { animation-delay: 45ms; }
+    .tile:nth-child(3) { animation-delay: 90ms; }
+    .tile:nth-child(4) { animation-delay: 135ms; }
+    .tile:nth-child(5) { animation-delay: 180ms; }
+    .tile::before {
+      content: ''; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity .25s;
+      background: radial-gradient(200px circle at var(--mx, 50%) var(--my, 50%), color-mix(in srgb, var(--brand) 18%, transparent), transparent 70%);
+    }
+    .tile > span { position: relative; z-index: 1; }
+    @media (hover: hover) {
+      .tile:hover { transform: translateY(-2px); border-color: color-mix(in srgb, var(--brand) 45%, var(--border)); box-shadow: 0 12px 26px -16px rgba(16, 40, 28, .45); }
+      .tile:hover::before { opacity: 1; }
+      .tile:hover .flag { transform: scale(1.1) rotate(-6deg); }
+    }
+    .tile:active { transform: scale(.985); }
+    .tile .flag { transition: transform .3s cubic-bezier(.3,1.6,.5,1), border-color .2s; }
+    .tile:has(input:checked) .flag { border-color: var(--brand); }
+    .tile:has(input:checked) .tick svg, .opts label:has(input:checked) .tick svg { animation: pop .35s cubic-bezier(.2,1.4,.4,1); }
+
+    /* Overview */
+    .ov-head .flag { animation: pop .5s cubic-bezier(.2,1.4,.4,1) backwards; }
+    .ov-sec { animation: rise .45s cubic-bezier(.2,.8,.2,1) backwards; animation-delay: calc(var(--i, 0) * 70ms + 80ms); }
+    .fact { border: 1px solid transparent; transition: transform .18s, border-color .18s, box-shadow .18s; }
+    .fact:hover { transform: translateY(-2px); border-color: color-mix(in srgb, var(--brand) 35%, transparent); box-shadow: 0 10px 20px -16px rgba(16, 40, 28, .5); }
+    .ov-tags span { transition: transform .15s, border-color .15s, color .15s; }
+    .ov-tags span:hover { transform: translateY(-1px); border-color: var(--brand); color: var(--brand); }
+
+    /* Fields */
+    .lbl-row > span:first-child { transition: color .15s; }
+    .field:focus-within > .lbl-row > span:first-child { color: var(--brand); }
+    .shake { animation: shake .4s; }
+    .msg { animation: rise .3s ease; }
+    .chips label:hover { transform: translateY(-1px); }
+    .chips label:active { transform: scale(.96); }
+    .chips label:has(input:checked) { animation: chipPop .28s ease; box-shadow: 0 8px 16px -10px rgba(46,139,87,.8); }
+    .opts label { transition: border-color .15s, background .15s, transform .15s; }
+    .opts label:hover { transform: translateX(3px); }
+    .consent { transition: border-color .15s, background .15s; }
+    .consent:has(input:checked) { border-color: var(--brand); background: var(--brand-50); }
+
+    /* Dropzone */
+    .drop .ico { transition: transform .25s cubic-bezier(.3,1.6,.5,1), background .2s, color .2s; }
+    .drop:hover .ico { transform: translateY(-3px); }
+    .drop .ico .ok { display: none; }
+    .drop.has .ico { background: var(--brand); color: #fff; }
+    .drop.has .ico .up { display: none; }
+    .drop.has .ico .ok { display: block; animation: pop .35s cubic-bezier(.2,1.4,.4,1); }
+    .drop.over { border-style: solid; border-color: var(--brand); background: var(--brand-50); box-shadow: 0 0 0 4px var(--ring); transform: scale(1.01); }
+
+    /* Buttons */
+    .btn svg { transition: transform .2s; }
+    .btn-primary { position: relative; overflow: hidden; background: linear-gradient(135deg, var(--brand), var(--brand-600)); }
+    .btn-primary::after {
+      content: ''; position: absolute; top: 0; bottom: 0; left: -60%; width: 40%; pointer-events: none;
+      background: linear-gradient(100deg, transparent, rgba(255,255,255,.35), transparent); transform: skewX(-20deg);
+    }
+    .btn-primary:not(:disabled):hover { transform: translateY(-1px); box-shadow: 0 14px 26px -10px rgba(46,139,87,.8); }
+    .btn-primary:not(:disabled):hover::after { left: 120%; transition: left .6s ease; }
+    .btn-primary:hover svg:last-child { transform: translateX(3px); }
+    .btn-ghost:hover svg { transform: translateX(-3px); }
+    .btn:not(:disabled):active { transform: scale(.97); }
+
+    /* Success */
+    .success { position: relative; overflow: hidden; }
+    .success .badge { position: relative; }
+    .success .badge::after { content: ''; position: absolute; inset: 0; border-radius: 50%; border: 2px solid var(--brand); opacity: 0;
+                             animation: ring 1.4s ease-out .45s 2 backwards; }
+    .success h2, .success .note, .success .ref-box { animation: rise .5s cubic-bezier(.2,.8,.2,1) backwards; }
+    .success h2 { animation-delay: .3s; } .success .note { animation-delay: .4s; } .success .ref-box { animation-delay: .5s; }
+    .ref-box button { transition: transform .12s, background .15s; }
+    .ref-box button:hover { background: var(--brand-600); }
+    .ref-box button:active { transform: scale(.95); }
+    .confetti { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+    .confetti i { position: absolute; left: 50%; top: 82px; width: 8px; height: 12px; border-radius: 2px; opacity: 0;
+                  animation: confetti var(--d, 1.6s) cubic-bezier(.15,.7,.3,1) var(--dl, 0s) forwards; }
+    @media (prefers-reduced-motion: no-preference) {
+      .success .badge svg path { stroke-dasharray: 24; stroke-dashoffset: 24; animation: draw .45s ease-out .35s forwards; }
+    }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+    /* ---------- Remote job page ---------- */
+    .stepper { grid-template-columns: repeat(2, 1fr); }
+    .rj-text p { margin: 0 0 12px; line-height: 1.75; }
+    .rj-text p:last-child { margin-bottom: 0; }
+    .rj-pay { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 8px; }
+    .rj-pay .fact b { font-size: 1.15rem; }
+    .rj-pay .fact small { display: block; margin-top: 2px; color: var(--muted); font-size: .8rem; line-height: 1.45; }
+    .ov-cta { grid-template-columns: 1fr; }
+    .edu-grid { display: grid; grid-template-columns: 1fr 2fr 1fr; gap: 0 14px; }
+    @media (max-width: 560px) { .edu-grid { grid-template-columns: 1fr 1fr; } .edu-grid .inst { grid-column: 1 / -1; order: -1; } }
+    fieldset.edu { border: 0; margin: 0; padding: 0; min-width: 0; }
+    fieldset.edu legend { padding: 0; margin-bottom: 10px; font-weight: 700; font-size: .95rem; }
+    .lbl-req::after { content: ' *'; color: var(--error); }
+    .done-steps { margin: 14px auto 0; max-width: 420px; padding: 12px 14px; border-radius: 14px; background: var(--brand-50);
+                  color: var(--brand-600); font-weight: 600; font-size: .92rem; line-height: 1.55; display: flex; gap: 10px; text-align: left; }
+    .done-steps svg { width: 20px; height: 20px; flex: none; margin-top: 1px; }
+  </style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <div class="brands">
+      <div class="partner">
+        <img src="assets/img/acs-logo.png" alt="ACS">
+        <span aria-label="Abroad"><i aria-hidden="true">A</i><i aria-hidden="true">b</i><i aria-hidden="true">r</i><i aria-hidden="true">o</i><i aria-hidden="true">a</i><i aria-hidden="true">d</i></span>
+      </div>
+      <span class="brand-sep" aria-hidden="true"></span>
+      <a class="logo" href="https://opearl.jp/">
+        <img src="https://opearl.jp/assets/img/opearl-logo.png" alt="OPearl">
+      </a>
+    </div>
+    <div class="seg" role="group" aria-label="Language">
+      <button type="button" data-lang="bn">বাংলা</button>
+      <button type="button" data-lang="ja">日本語</button>
+      <button type="button" data-lang="en">EN</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <span class="orb o1" aria-hidden="true"></span><span class="orb o2" aria-hidden="true"></span><span class="orb o3" aria-hidden="true"></span>
+  <div class="hero-inner">
+    <span class="eyebrow"><span class="dot"></span><span data-i18n="eyebrow"></span></span>
+    <h1 data-i18n="title"></h1>
+    <p data-i18n="subtitle"></p>
+    <div class="perks">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="perk1"></span></span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="perk2"></span></span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="perk3"></span></span>
+    </div>
+  </div>
+</section>
+
+<main class="shell">
+  <div class="card" id="card">
+
+    <form id="f" novalidate>
+      <input type="hidden" name="lang" id="langField" value="bn">
+      <!-- Honeypot: hidden from people, bots fill it in -->
+      <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"
+             style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+
+      <div class="card-head">
+        <ol class="stepper" id="stepper">
+          <li data-go="0"><div class="bar"></div><span><span class="num">01</span><span class="lbl" data-i18n="s1"></span></span></li>
+          <li data-go="1"><div class="bar"></div><span><span class="num">02</span><span class="lbl" data-i18n="s2"></span></span></li>
+        </ol>
+      </div>
+
+      <div class="card-body">
+
+        <!-- STEP 1: About the job -->
+        <section class="step" data-step="0">
+          <div class="ov-head">
+            <span class="flag">📱</span>
+            <div>
+              <h2 class="step-title" data-i18n="t1"></h2>
+              <p class="step-sub" data-i18n="d1"></p>
+            </div>
+          </div>
+
+          <div class="ov-sec rj-text" style="--i:0">
+            <h3 data-i18n="ov.about"></h3>
+            <p data-i18n="p1"></p>
+            <p data-i18n="p2"></p>
+            <p data-i18n="p3"></p>
+          </div>
+
+          <div class="ov-sec" style="--i:1">
+            <h3 data-i18n="ov.pay"></h3>
+            <div class="rj-pay">
+              <div class="fact"><span data-i18n="pay1.l"></span><b data-i18n="pay1.v"></b><small data-i18n="pay1.n"></small></div>
+              <div class="fact"><span data-i18n="pay2.l"></span><b data-i18n="pay2.v"></b><small data-i18n="pay2.n"></small></div>
+              <div class="fact"><span data-i18n="pay3.l"></span><b data-i18n="pay3.v"></b><small data-i18n="pay3.n"></small></div>
+            </div>
+          </div>
+
+          <div class="ov-sec" style="--i:2">
+            <h3 data-i18n="ov.req"></h3>
+            <ul class="ov-list">
+              <li data-i18n="req1"></li>
+              <li data-i18n="req2"></li>
+            </ul>
+          </div>
+
+          <div class="ov-cta">
+            <button type="button" class="btn btn-primary" id="start">
+              <span data-i18n="apply"></span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+        </section>
+
+        <!-- STEP 2: The form -->
+        <section class="step" data-step="1" hidden>
+          <h2 class="step-title" data-i18n="t2"></h2>
+          <p class="step-sub" data-i18n="d2"></p>
+
+          <div class="field req">
+            <label class="lbl-row" for="fullName"><span data-i18n="f.fullName"></span></label>
+            <input id="fullName" name="fullName" required minlength="2" autocomplete="name">
+          </div>
+
+          <div class="field req">
+            <label class="lbl-row" for="phone"><span data-i18n="f.phone"></span></label>
+            <input id="phone" name="phone" type="tel" inputmode="tel" placeholder="01XXXXXXXXX" required autocomplete="tel">
+          </div>
+
+          <fieldset class="edu field">
+            <legend class="lbl-req" data-i18n="f.education"></legend>
+            <div class="edu-grid">
+              <div class="field req">
+                <label class="lbl-row" for="hscYear"><span data-i18n="f.hscYear"></span></label>
+                <input id="hscYear" name="hscYear" type="number" inputmode="numeric" min="1970" step="1" placeholder="2022" required>
+              </div>
+              <div class="field req inst">
+                <label class="lbl-row" for="institution"><span data-i18n="f.institution"></span><small data-i18n="h.institution"></small></label>
+                <input id="institution" name="institution" required data-i18n-ph="ph.institution">
+              </div>
+              <div class="field req">
+                <label class="lbl-row" for="grade"><span data-i18n="f.grade"></span></label>
+                <input id="grade" name="grade" required data-i18n-ph="ph.grade">
+              </div>
+            </div>
+          </fieldset>
+
+          <div class="grid">
+            <div class="field req">
+              <label class="lbl-row" for="iphoneModel"><span data-i18n="f.iphone"></span></label>
+              <select id="iphoneModel" name="iphoneModel" required>
+                <option value="" data-i18n="select"></option>
+                <option>iPhone 12</option>
+                <option>iPhone 13</option>
+                <option>iPhone 14</option>
+                <option>iPhone 15</option>
+                <option>iPhone 16</option>
+                <option>iPhone 17</option>
+                <option>iPhone 18</option>
+              </select>
+            </div>
+            <div class="field req">
+              <label class="lbl-row" for="weeklyHours"><span data-i18n="f.hours"></span><small data-i18n="h.hours"></small></label>
+              <select id="weeklyHours" name="weeklyHours" required>
+                <option value="" data-i18n="select"></option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field req">
+            <label class="lbl-row" for="address"><span data-i18n="f.address"></span></label>
+            <textarea id="address" name="address" required minlength="3" autocomplete="street-address" data-i18n-ph="ph.address"></textarea>
+          </div>
+
+          <label class="consent">
+            <input type="checkbox" name="consent" value="yes" required>
+            <span data-i18n="consent"></span>
+          </label>
+        </section>
+
+        <div class="msg" id="msg" role="alert" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4m0 4h.01"/></svg>
+          <span id="msgText"></span>
+        </div>
+
+        <div class="actions" id="actions" hidden>
+          <button type="button" class="btn btn-ghost" id="back">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+            <span data-i18n="back"></span>
+          </button>
+          <span class="spacer"></span>
+          <button type="submit" class="btn btn-primary" id="submit">
+            <span id="submitLabel" data-i18n="submit"></span>
+          </button>
+        </div>
+      </div>
+    </form>
+
+    <div class="success" id="done" hidden>
+      <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+      <h2 data-i18n="done.title"></h2>
+      <p class="note" data-i18n="done.note"></p>
+      <div class="done-steps">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+        <span data-i18n="done.interview"></span>
+      </div>
+      <div class="ref-box">
+        <span style="text-align:left"><span class="lbl" data-i18n="done.ref" style="display:block"></span><span class="ref" id="ref"></span></span>
+        <button type="button" id="copy" data-i18n="copy"></button>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  ©️ <span id="yr"></span> <a href="https://opearl.jp/" target="_blank" rel="noopener" data-i18n="footer"></a> · Mirai Consulting Group
+</footer>
+
+<script>
+  // ====== CONFIG: paste your Apps Script Web App URL (ends with /exec) ======
+  // Backend source and setup steps: apps-script/remote-job/README.md (its own Google Sheet)
+  const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzL4MI85Mlx42yzoTapounGsrPpk3RUOlcp_wz927ovJ1jcNBT49-9VwQ5wQEqo4Mdx/exec';
+  // ==========================================================================
+
+  // ?lang=ja or ?lang=en in the page URL picks the language; default is Bangla
+  const INITIAL_LANG = (new URLSearchParams(location.search).get('lang') || '').toLowerCase();
+
+  const I18N = {
+    bn: {
+      eyebrow: 'রিমোট কাজ · আবেদন চলছে', title: 'বাসায় বসে পেইড রিমোট কাজ',
+      subtitle: 'AI আর রোবটকে শেখানোর ডেটা কালেকশনের কাজ। iPhone 12 বা তার পরের মডেল থাকলেই আবেদন করুন।',
+      perk1: 'বাসা থেকে কাজ', perk2: 'ঘণ্টায় ৳১৩০–৳১৫০', perk3: 'নিয়মিত ট্রেনিং',
+      s1: 'কাজের তথ্য', s2: 'আবেদন',
+      t1: 'রিমোট ডেটা কালেকশনের কাজ', d1: 'বাসায় বসে, আপনার iPhone দিয়ে',
+      'ov.about': 'সংক্ষেপে', 'ov.pay': 'পেমেন্ট', 'ov.req': 'যোগ্যতা',
+      p1: 'আমরা এখন AI আর রোবটকে শেখানোর জন্য কিছু ডেটা কালেক্ট করছি। কাজটা পেইড। যাদের iPhone 12 বা তার পরের মডেল আছে, তারাই এই কাজের জন্য এলিজেবল। কাজটা বাসায় বসেই করা যাবে।',
+      p2: 'পেমেন্ট হবে প্রতি অ্যাপ্রুভড ঘণ্টায় ৳১৩০। কেউ মাসে ১৮০ অ্যাপ্রুভড ঘণ্টা পুরো করলে তার রেট হবে ঘণ্টায় ৳১৫০, মানে ১৮০ × ১৫০ = ৳২৭,০০০। এই টাকাটা আমরা তাদের মাসিক পেমেন্ট হিসেবে দিব।',
+      p3: 'ইতিমধ্যে আমাদের সাথে অনেক মানুষ কাজ করছে, নিয়মিত ট্রেনিংও চলছে। কাজটা যে ঠিকমতো চলছে, সেটা আমরা দেখাতে পেরেছি। বাংলাদেশে আমরাই প্রথম এই কাজটা করছি।',
+      'pay1.l': 'প্রতি অ্যাপ্রুভড ঘণ্টা', 'pay1.v': '৳১৩০', 'pay1.n': 'সাধারণ রেট',
+      'pay2.l': 'মাসে ১৮০ অ্যাপ্রুভড ঘণ্টা হলে', 'pay2.v': '৳১৫০ / ঘণ্টা', 'pay2.n': 'বাড়তি রেট',
+      'pay3.l': 'মাসিক পেমেন্ট', 'pay3.v': '৳২৭,০০০', 'pay3.n': '১৮০ ঘণ্টা × ৳১৫০',
+      req1: 'iPhone 12 বা তার পরের মডেল', req2: 'বাসায় বসে কাজ করার সময়',
+      apply: 'আবেদন করুন',
+      t2: 'আবেদন ফর্ম', d2: 'তথ্যগুলো দিন। ছোট একটা ইন্টারভিউতে আমরা তথ্যগুলো যাচাই করব।',
+      'f.fullName': 'নাম', 'f.phone': 'মোবাইল নম্বর',
+      'f.education': 'শিক্ষা',
+      'f.hscYear': 'HSC সাল', 'f.institution': 'সর্বশেষ প্রতিষ্ঠান', 'h.institution': 'স্কুল / কলেজ / বিশ্ববিদ্যালয়',
+      'ph.institution': 'যেমন: ঢাকা কলেজ', 'f.grade': 'গ্রেড', 'ph.grade': 'যেমন: GPA 4.50',
+      'f.iphone': 'iPhone মডেল', 'f.hours': 'সাপ্তাহিক কাজের সময়', 'h.hours': 'ঘণ্টা',
+      'f.address': 'ঠিকানা', 'ph.address': 'বাসা, এলাকা, জেলা',
+      select: 'বেছে নিন', hrs: 'ঘণ্টা',
+      consent: 'আমি নিশ্চিত করছি যে দেওয়া সব তথ্য সঠিক, এবং যোগাযোগের জন্য OPearl এই তথ্য ব্যবহার করতে পারবে।',
+      back: 'পেছনে', submit: 'আবেদন জমা দিন', submitting: 'জমা হচ্ছে...',
+      'done.title': 'আবেদন সফলভাবে জমা হয়েছে!',
+      'done.note': 'আইডিটি সংরক্ষণ করুন। আমাদের টিম শীঘ্রই আপনার সাথে যোগাযোগ করবে।',
+      'done.interview': 'তথ্যগুলো যাচাই করার জন্য আমরা একটা ছোট ইন্টারভিউ নিব।',
+      'done.ref': 'রেফারেন্স আইডি',
+      copy: 'কপি', copied: 'কপি হয়েছে ✓', footer: 'OPearl Co., Ltd.',
+      err: {
+        BUSY: 'সার্ভার ব্যস্ত, একটু পরে আবার চেষ্টা করুন।', NAME: 'আপনার নাম লিখুন।',
+        PHONE: 'সঠিক মোবাইল নম্বর দিন (01XXXXXXXXX)।', YEAR: 'সঠিক HSC সাল দিন।',
+        EDU: 'শিক্ষার সব তথ্য দিন।', IPHONE: 'তালিকা থেকে iPhone মডেল বেছে নিন।', HOURS: 'সাপ্তাহিক কাজের সময় বেছে নিন।',
+        ADDRESS: 'আপনার ঠিকানা লিখুন।', CONSENT: 'অনুগ্রহ করে সম্মতি দিন।',
+        DUPLICATE: 'এই নম্বর দিয়ে আগেই আবেদন জমা দেওয়া হয়েছে।',
+        SERVER: 'কিছু একটা সমস্যা হয়েছে। আবার চেষ্টা করুন।', NETWORK: 'নেটওয়ার্ক সমস্যা। আবার চেষ্টা করুন।',
+      },
+    },
+
+    ja: {
+      eyebrow: 'リモートワーク · 募集中', title: '自宅でできる、報酬ありのリモートワーク',
+      subtitle: 'AIやロボットの学習用データを集めるお仕事です。iPhone 12以降をお持ちの方はご応募ください。',
+      perk1: '在宅で作業', perk2: '時給৳130〜৳150', perk3: '定期的なトレーニング',
+      s1: '仕事内容', s2: '応募',
+      t1: 'リモートのデータ収集のお仕事', d1: '自宅で、お手持ちのiPhoneを使って',
+      'ov.about': '概要', 'ov.pay': '報酬', 'ov.req': '応募条件',
+      p1: '現在、AIやロボットの学習用データを収集しています。報酬のあるお仕事です。iPhone 12以降のモデルをお持ちの方が対象です。自宅で作業できます。',
+      p2: '報酬は承認された1時間あたり৳130です。1か月の承認時間が180時間に達した方は時給৳150となり、180 × 150 = ৳27,000になります。この金額を月々の報酬としてお支払いします。',
+      p3: 'すでに多くの方が私たちと一緒に働いており、定期的なトレーニングも行っています。このお仕事がきちんと運営されていることも実証済みです。バングラデシュでこのお仕事を始めたのは私たちが初めてです。',
+      'pay1.l': '承認された1時間あたり', 'pay1.v': '৳130', 'pay1.n': '通常の時給',
+      'pay2.l': '月180承認時間に達した場合', 'pay2.v': '৳150 / 時間', 'pay2.n': '上乗せ時給',
+      'pay3.l': '月々の報酬', 'pay3.v': '৳27,000', 'pay3.n': '180時間 × ৳150',
+      req1: 'iPhone 12以降のモデル', req2: '自宅で作業できる時間',
+      apply: '応募する',
+      t2: '応募フォーム', d2: '以下をご記入ください。短い面接で内容を確認します。',
+      'f.fullName': '氏名', 'f.phone': '携帯電話番号',
+      'f.education': '学歴',
+      'f.hscYear': 'HSC修了年', 'f.institution': '最終学歴の学校名', 'h.institution': '高校・カレッジ・大学',
+      'ph.institution': '例：Dhaka College', 'f.grade': '成績', 'ph.grade': '例：GPA 4.50',
+      'f.iphone': 'iPhoneのモデル', 'f.hours': '週あたりの作業時間', 'h.hours': '時間',
+      'f.address': '住所', 'ph.address': '番地・地域・県',
+      select: '選択してください', hrs: '時間',
+      consent: '入力した情報が正確であること、またOPearlが連絡のためにこの情報を利用することに同意します。',
+      back: '戻る', submit: '応募する', submitting: '送信中...',
+      'done.title': '応募を受け付けました！',
+      'done.note': 'このIDを保存してください。担当者より近日中にご連絡します。',
+      'done.interview': '内容を確認するため、短い面接を行います。',
+      'done.ref': '受付番号',
+      copy: 'コピー', copied: 'コピーしました ✓', footer: 'OPearl Co., Ltd.',
+      err: {
+        BUSY: 'サーバーが混み合っています。しばらくしてから再度お試しください。', NAME: '氏名を入力してください。',
+        PHONE: '正しい携帯電話番号を入力してください（01XXXXXXXXX）。', YEAR: '正しいHSC修了年を入力してください。',
+        EDU: '学歴をすべて入力してください。', IPHONE: 'iPhoneのモデルを選択してください。', HOURS: '週あたりの作業時間を選択してください。',
+        ADDRESS: '住所を入力してください。', CONSENT: '同意にチェックしてください。',
+        DUPLICATE: 'この電話番号ではすでに応募済みです。',
+        SERVER: 'エラーが発生しました。もう一度お試しください。', NETWORK: '通信エラーです。もう一度お試しください。',
+      },
+    },
+
+    en: {
+      eyebrow: 'Remote work · Applications open', title: 'Paid remote work from home',
+      subtitle: 'Collect data that trains AI and robots. If you have an iPhone 12 or later, apply below.',
+      perk1: 'Work from home', perk2: '৳130–৳150 per hour', perk3: 'Regular training',
+      s1: 'About the job', s2: 'Apply',
+      t1: 'Remote data collection job', d1: 'From home, with your iPhone',
+      'ov.about': 'Overview', 'ov.pay': 'Payment', 'ov.req': 'Who can apply',
+      p1: 'We are collecting data to train AI and robots. This is paid work. Anyone with an iPhone 12 or a later model is eligible. You can do the work from home.',
+      p2: 'You are paid ৳130 per approved hour. If you complete 180 approved hours in a month, your rate becomes ৳150 per hour, so 180 × 150 = ৳27,000. We pay this as your monthly payment.',
+      p3: 'Many people already work with us, and we run regular training. We have shown that the work runs properly. We are the first in Bangladesh to do this work.',
+      'pay1.l': 'Per approved hour', 'pay1.v': '৳130', 'pay1.n': 'Standard rate',
+      'pay2.l': 'With 180 approved hours a month', 'pay2.v': '৳150 / hour', 'pay2.n': 'Higher rate',
+      'pay3.l': 'Monthly payment', 'pay3.v': '৳27,000', 'pay3.n': '180 hours × ৳150',
+      req1: 'iPhone 12 or a later model', req2: 'Time to work from home',
+      apply: 'Apply now',
+      t2: 'Application form', d2: 'Fill in the details below. We will verify them in a short interview.',
+      'f.fullName': 'Name', 'f.phone': 'Mobile number',
+      'f.education': 'Education',
+      'f.hscYear': 'HSC year', 'f.institution': 'Latest institution', 'h.institution': 'School / college / university',
+      'ph.institution': 'e.g. Dhaka College', 'f.grade': 'Grade', 'ph.grade': 'e.g. GPA 4.50',
+      'f.iphone': 'iPhone model', 'f.hours': 'Weekly working hours', 'h.hours': 'hours',
+      'f.address': 'Address', 'ph.address': 'House, area, district',
+      select: 'Select', hrs: 'hours',
+      consent: 'I confirm that the information is correct and that OPearl may use it to contact me.',
+      back: 'Back', submit: 'Submit application', submitting: 'Submitting...',
+      'done.title': 'Application received!',
+      'done.note': 'Please save this ID. Our team will contact you soon.',
+      'done.interview': 'We will take a short interview to verify your information.',
+      'done.ref': 'Reference ID',
+      copy: 'Copy', copied: 'Copied ✓', footer: 'OPearl Co., Ltd.',
+      err: {
+        BUSY: 'The server is busy. Please try again in a moment.', NAME: 'Please enter your name.',
+        PHONE: 'Enter a valid mobile number (01XXXXXXXXX).', YEAR: 'Enter a valid HSC year.',
+        EDU: 'Please fill in all education details.', IPHONE: 'Choose your iPhone model from the list.', HOURS: 'Choose your weekly working hours.',
+        ADDRESS: 'Please enter your address.', CONSENT: 'Please tick the consent box.',
+        DUPLICATE: 'An application with this number has already been submitted.',
+        SERVER: 'Something went wrong. Please try again.', NETWORK: 'Network problem. Please try again.',
+      },
+    },
+  };
+
+  const $ = id => document.getElementById(id);
+  const form = $('f');
+  const steps = [...document.querySelectorAll('.step')];
+  const stepperItems = [...document.querySelectorAll('#stepper li')];
+  const btnBack = $('back'), btnSubmit = $('submit');
+  const HOURS_MIN = 2, HOURS_MAX = 75;
+  let lang = 'bn', step = 0, lastErr = null, submitting = false;
+
+  const t = k => I18N[lang][k] ?? I18N.en[k] ?? k;
+  const tErr = c => I18N[lang].err[c] || I18N[lang].err.SERVER;
+
+  // HSC year: 1970 up to next year (results can still be pending)
+  $('hscYear').max = new Date().getFullYear() + 1;
+
+  // Weekly hours: 2 to 75
+  function renderHours() {
+    const sel = $('weeklyHours'), cur = sel.value;
+    sel.querySelectorAll('option:not([value=""])').forEach(o => o.remove());
+    for (let h = HOURS_MIN; h <= HOURS_MAX; h++) sel.add(new Option(`${h} ${t('hrs')}`, String(h)));
+    sel.value = cur;
+  }
+
+  // ---------- Language ----------
+  function setLang(next) {
+    lang = I18N[next] ? next : 'bn';
+    document.documentElement.lang = lang;
+    $('langField').value = lang;
+    document.querySelectorAll('[data-i18n]').forEach(el => (el.textContent = t(el.dataset.i18n)));
+    document.querySelectorAll('[data-i18n-ph]').forEach(el => (el.placeholder = t(el.dataset.i18nPh)));
+    document.querySelectorAll('.seg button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
+    renderHours();
+    if (submitting) $('submitLabel').textContent = t('submitting');
+    if (lastErr) $('msgText').textContent = tErr(lastErr);
+    validatePhone();
+    try { localStorage.setItem('opearl_lang', lang); } catch (_) {}
+  }
+  document.querySelectorAll('.seg button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+
+  // ---------- Phone ----------
+  function normalizeBdPhone(p) {
+    let d = String(p || '').replace(/\D/g, '');
+    if (d.startsWith('880')) d = '0' + d.slice(3);
+    if (d.length === 10 && d.startsWith('1')) d = '0' + d;
+    return /^01[3-9]\d{8}$/.test(d) ? d : null;
+  }
+  function validatePhone() {
+    const el = $('phone');
+    el.setCustomValidity(!el.value || normalizeBdPhone(el.value) ? '' : tErr('PHONE'));
+  }
+  $('phone').addEventListener('input', validatePhone);
+
+  // ---------- Errors ----------
+  function showError(code) {
+    lastErr = code;
+    $('msgText').textContent = tErr(code);
+    $('msg').hidden = false;
+  }
+  function clearError() { lastErr = null; $('msg').hidden = true; }
+
+  // ---------- Steps ----------
+  function showStep(i) {
+    step = i;
+    steps.forEach((s, k) => (s.hidden = k !== i));
+    stepperItems.forEach((li, k) => {
+      li.classList.toggle('active', k === i);
+      li.classList.toggle('done', k < i);
+    });
+    $('actions').hidden = i === 0;
+    clearError();
+    const top = $('card').getBoundingClientRect().top + window.scrollY - 70;
+    if (window.scrollY > top) window.scrollTo({ top, behavior: 'smooth' });
+    if (i === 1 && window.matchMedia('(min-width: 700px)').matches) $('fullName').focus({ preventScroll: true });
+  }
+  $('start').addEventListener('click', () => showStep(1));
+  btnBack.addEventListener('click', () => showStep(0));
+  stepperItems.forEach((li, k) => li.addEventListener('click', () => { if (k < step) showStep(k); }));
+
+  // Every field is required: the first missing or invalid one is shaken, focused and named in the error bar
+  const FIELD_ERR = { fullName: 'NAME', phone: 'PHONE', hscYear: 'YEAR', institution: 'EDU', grade: 'EDU',
+                      iphoneModel: 'IPHONE', weeklyHours: 'HOURS', address: 'ADDRESS', consent: 'CONSENT' };
+  function validForm() {
+    steps[1].classList.add('touched');
+    validatePhone();
+    for (const el of steps[1].querySelectorAll('input, select, textarea')) {
+      if (el.type !== 'checkbox' && el.value !== el.value.trim()) el.value = el.value.trim();
+      if (!el.checkValidity()) {
+        const fld = el.closest('.field') || el.closest('.consent');
+        if (fld) { fld.classList.remove('shake'); void fld.offsetWidth; fld.classList.add('shake'); }
+        showError(FIELD_ERR[el.name] || 'SERVER');
+        el.focus({ preventScroll: true });
+        el.scrollIntoView({ block: 'center', behavior: 'smooth' });
+        return false;
+      }
+    }
+    clearError();
+    return true;
+  }
+  // The error bar clears once the person starts fixing things
+  form.addEventListener('input', () => { if (lastErr && lastErr !== 'DUPLICATE') clearError(); });
+
+  // ---------- Submit ----------
+  function setSubmitting(on) {
+    submitting = on;
+    btnSubmit.disabled = on;
+    btnBack.disabled = on;
+    $('submitLabel').textContent = t(on ? 'submitting' : 'submit');
+    const sp = btnSubmit.querySelector('.spin');
+    if (on && !sp) btnSubmit.insertAdjacentHTML('afterbegin', '<span class="spin"></span>');
+    if (!on && sp) sp.remove();
+  }
+
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    if (submitting) return;
+    if (step === 0) return showStep(1);
+    if (!validForm()) return;
+
+    const data = Object.fromEntries(new FormData(form).entries());
+    data.phone = normalizeBdPhone(data.phone);
+
+    if (!/^https:\/\/script\.google\.com\/macros\/s\/.+\/exec$/.test(SCRIPT_URL)) {
+      console.error('remote-job.html: SCRIPT_URL is not set. See apps-script/remote-job/README.md.');
+      return showError('SERVER');
+    }
+
+    clearError();
+    setSubmitting(true);
+
+    let res;
+    try {
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 60000);
+      // text/plain keeps this a "simple" CORS request, so no preflight is needed
+      const r = await fetch(SCRIPT_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify(data),
+        redirect: 'follow',
+        signal: ctrl.signal,
+      });
+      clearTimeout(timer);
+      res = await r.json();
+    } catch (_) {
+      setSubmitting(false);
+      return showError('NETWORK');
+    }
+
+    if (res && res.ok) {
+      form.hidden = true;
+      $('ref').textContent = res.refId;
+      $('done').hidden = false;
+      celebrate();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } else {
+      setSubmitting(false);
+      showError((res && res.code) || 'SERVER');
+    }
+  });
+
+  function celebrate() {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const box = document.createElement('div');
+    box.className = 'confetti';
+    box.setAttribute('aria-hidden', 'true');
+    const colors = ['#2e8b57', '#4fbf83', '#b7f5d1', '#f5c84b', '#ff8a65', '#6fb7ff'];
+    for (let i = 0; i < 48; i++) {
+      const p = document.createElement('i'), a = Math.random() * Math.PI * 2, r = 90 + Math.random() * 200;
+      p.style.cssText = `--x:${(Math.cos(a) * r).toFixed(0)}px;--y:${(Math.sin(a) * r * .7 - 60).toFixed(0)}px;` +
+        `--r:${(Math.random() * 720 - 360).toFixed(0)}deg;--d:${(1.3 + Math.random() * .9).toFixed(2)}s;--dl:${(.25 + Math.random() * .15).toFixed(2)}s;` +
+        `background:${colors[i % colors.length]};` + (i % 3 ? '' : 'border-radius:50%;height:8px;');
+      box.appendChild(p);
+    }
+    $('done').prepend(box);
+    setTimeout(() => box.remove(), 3200);
+  }
+
+  $('copy').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText($('ref').textContent); } catch (_) {}
+    $('copy').textContent = t('copied');
+    setTimeout(() => ($('copy').textContent = t('copy')), 1800);
+  });
+
+  // ---------- Init: ?lang= link wins, then last choice, then Bangla ----------
+  $('yr').textContent = new Date().getFullYear();
+  let start = INITIAL_LANG;
+  if (!I18N[start]) {
+    try { start = localStorage.getItem('opearl_lang') || 'bn'; } catch (_) { start = 'bn'; }
+  }
+  setLang(start);
+  showStep(0);
+</script>
+</body>
+</html>
