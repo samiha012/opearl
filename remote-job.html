@@ -494,6 +494,7 @@
     @media (max-width: 560px) { .edu-grid { grid-template-columns: 1fr 1fr; } .edu-grid .inst { grid-column: 1 / -1; order: -1; } }
     fieldset.edu { border: 0; margin: 0; padding: 0; min-width: 0; }
     fieldset.edu legend { padding: 0; margin-bottom: 10px; font-weight: 700; font-size: .95rem; }
+    .lbl-req::after { content: ' *'; color: var(--error); }
     .done-steps { margin: 14px auto 0; max-width: 420px; padding: 12px 14px; border-radius: 14px; background: var(--brand-50);
                   color: var(--brand-600); font-weight: 600; font-size: .92rem; line-height: 1.55; display: flex; gap: 10px; text-align: left; }
     .done-steps svg { width: 20px; height: 20px; flex: none; margin-top: 1px; }
@@ -611,7 +612,7 @@
           </div>
 
           <fieldset class="edu field">
-            <legend data-i18n="f.education"></legend>
+            <legend class="lbl-req" data-i18n="f.education"></legend>
             <div class="edu-grid">
               <div class="field req">
                 <label class="lbl-row" for="hscYear"><span data-i18n="f.hscYear"></span></label>
@@ -703,7 +704,7 @@
 <script>
   // ====== CONFIG: paste your Apps Script Web App URL (ends with /exec) ======
   // Backend source and setup steps: apps-script/remote-job/README.md (its own Google Sheet)
-  const SCRIPT_URL = 'PASTE_YOUR_WEB_APP_URL_HERE';
+  const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzL4MI85Mlx42yzoTapounGsrPpk3RUOlcp_wz927ovJ1jcNBT49-9VwQ5wQEqo4Mdx/exec';
   // ==========================================================================
 
   // ?lang=ja or ?lang=en in the page URL picks the language; default is Bangla
@@ -908,19 +909,28 @@
   btnBack.addEventListener('click', () => showStep(0));
   stepperItems.forEach((li, k) => li.addEventListener('click', () => { if (k < step) showStep(k); }));
 
+  // Every field is required: the first missing or invalid one is shaken, focused and named in the error bar
+  const FIELD_ERR = { fullName: 'NAME', phone: 'PHONE', hscYear: 'YEAR', institution: 'EDU', grade: 'EDU',
+                      iphoneModel: 'IPHONE', weeklyHours: 'HOURS', address: 'ADDRESS', consent: 'CONSENT' };
   function validForm() {
     steps[1].classList.add('touched');
     validatePhone();
     for (const el of steps[1].querySelectorAll('input, select, textarea')) {
+      if (el.type !== 'checkbox' && el.value !== el.value.trim()) el.value = el.value.trim();
       if (!el.checkValidity()) {
-        const fld = el.closest('.field');
+        const fld = el.closest('.field') || el.closest('.consent');
         if (fld) { fld.classList.remove('shake'); void fld.offsetWidth; fld.classList.add('shake'); }
-        el.reportValidity();
+        showError(FIELD_ERR[el.name] || 'SERVER');
+        el.focus({ preventScroll: true });
+        el.scrollIntoView({ block: 'center', behavior: 'smooth' });
         return false;
       }
     }
+    clearError();
     return true;
   }
+  // The error bar clears once the person starts fixing things
+  form.addEventListener('input', () => { if (lastErr && lastErr !== 'DUPLICATE') clearError(); });
 
   // ---------- Submit ----------
   function setSubmitting(on) {
