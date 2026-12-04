@@ -487,6 +487,9 @@
     .stepper { grid-template-columns: repeat(2, 1fr); }
     .rj-text p { margin: 0 0 12px; line-height: 1.75; }
     .rj-text p:last-child { margin-bottom: 0; }
+    .rj-flyer { display: block; margin-top: 16px; border-radius: 16px; overflow: hidden; border: 1px solid var(--border);
+                box-shadow: 0 10px 30px -18px rgba(16, 40, 28, .45); }
+    .rj-flyer img { display: block; width: 100%; height: auto; }
     .rj-pay { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 8px; }
     .rj-pay .fact b { font-size: 1.15rem; }
     .rj-pay .fact small { display: block; margin-top: 2px; color: var(--muted); font-size: .8rem; line-height: 1.45; }
@@ -570,6 +573,9 @@
             <p data-i18n="p1"></p>
             <p data-i18n="p2"></p>
             <p data-i18n="p3"></p>
+            <a class="rj-flyer" href="assets/img/remote-job-flyer.jpg" target="_blank" rel="noopener">
+              <img src="assets/img/remote-job-flyer.jpg" width="1280" height="1600" loading="lazy" data-i18n-alt="flyerAlt">
+            </a>
           </div>
 
           <div class="ov-sec" style="--i:1">
@@ -718,7 +724,7 @@
       perk1: 'বাসা থেকে কাজ', perk2: 'ঘণ্টায় ৳১৩০–৳১৫০', perk3: 'নিয়মিত ট্রেনিং',
       s1: 'কাজের তথ্য', s2: 'আবেদন',
       t1: 'রিমোট ডেটা কালেকশনের কাজ', d1: 'বাসায় বসে, আপনার iPhone দিয়ে',
-      'ov.about': 'সংক্ষেপে', 'ov.pay': 'পেমেন্ট', 'ov.req': 'যোগ্যতা',
+      'ov.about': 'সংক্ষেপে', flyerAlt: 'AI ডেটা কন্ট্রিবিউটর: গলায় লাগানো iPhone দিয়ে রান্না, থালাবাসন ধোয়া, পরিষ্কার করা, কাপড় ভাঁজ করা ইত্যাদি দৈনন্দিন কাজ রেকর্ড করুন। বাসা থেকে কাজ, দিনে প্রায় ৬ ঘণ্টা, ট্রেনিং ও নেক মাউন্ট দেওয়া হবে।', 'ov.pay': 'পেমেন্ট', 'ov.req': 'যোগ্যতা',
       p1: 'আমরা এখন AI আর রোবটকে শেখানোর জন্য কিছু ডেটা কালেক্ট করছি। কাজটা পেইড। যাদের iPhone 12 বা তার পরের মডেল আছে, তারাই এই কাজের জন্য এলিজেবল। কাজটা বাসায় বসেই করা যাবে।',
       p2: 'পেমেন্ট হবে প্রতি অ্যাপ্রুভড ঘণ্টায় ৳১৩০। কেউ মাসে ১৮০ অ্যাপ্রুভড ঘণ্টা পুরো করলে তার রেট হবে ঘণ্টায় ৳১৫০, মানে ১৮০ × ১৫০ = ৳২৭,০০০। এই টাকাটা আমরা তাদের মাসিক পেমেন্ট হিসেবে দিব।',
       p3: 'ইতিমধ্যে আমাদের সাথে অনেক মানুষ কাজ করছে, নিয়মিত ট্রেনিংও চলছে। কাজটা যে ঠিকমতো চলছে, সেটা আমরা দেখাতে পেরেছি। বাংলাদেশে আমরাই প্রথম এই কাজটা করছি।',
@@ -758,7 +764,7 @@
       perk1: '在宅で作業', perk2: '時給৳130〜৳150', perk3: '定期的なトレーニング',
       s1: '仕事内容', s2: '応募',
       t1: 'リモートのデータ収集のお仕事', d1: '自宅で、お手持ちのiPhoneを使って',
-      'ov.about': '概要', 'ov.pay': '報酬', 'ov.req': '応募条件',
+      'ov.about': '概要', flyerAlt: 'AIデータ・コントリビューター：首掛けのiPhoneで料理、皿洗い、掃除、洗濯物たたみなどの日常作業を撮影するお仕事。在宅、1日約6時間、トレーニングと首掛けマウントあり。', 'ov.pay': '報酬', 'ov.req': '応募条件',
       p1: '現在、AIやロボットの学習用データを収集しています。報酬のあるお仕事です。iPhone 12以降のモデルをお持ちの方が対象です。自宅で作業できます。',
       p2: '報酬は承認された1時間あたり৳130です。1か月の承認時間が180時間に達した方は時給৳150となり、180 × 150 = ৳27,000になります。この金額を月々の報酬としてお支払いします。',
       p3: 'すでに多くの方が私たちと一緒に働いており、定期的なトレーニングも行っています。このお仕事がきちんと運営されていることも実証済みです。バングラデシュでこのお仕事を始めたのは私たちが初めてです。',
@@ -798,7 +804,7 @@
       perk1: 'Work from home', perk2: '৳130–৳150 per hour', perk3: 'Regular training',
       s1: 'About the job', s2: 'Apply',
       t1: 'Remote data collection job', d1: 'From home, with your iPhone',
-      'ov.about': 'Overview', 'ov.pay': 'Payment', 'ov.req': 'Who can apply',
+      'ov.about': 'Overview', flyerAlt: 'AI Data Contributor: film everyday tasks such as cooking, washing dishes, cleaning and folding laundry with a neck-mounted iPhone. Work from home, about 6 hours a day, training and neck mount provided.', 'ov.pay': 'Payment', 'ov.req': 'Who can apply',
       p1: 'We are collecting data to train AI and robots. This is paid work. Anyone with an iPhone 12 or a later model is eligible. You can do the work from home.',
       p2: 'You are paid ৳130 per approved hour. If you complete 180 approved hours in a month, your rate becomes ৳150 per hour, so 180 × 150 = ৳27,000. We pay this as your monthly payment.',
       p3: 'Many people already work with us, and we run regular training. We have shown that the work runs properly. We are the first in Bangladesh to do this work.',
@@ -862,6 +868,7 @@
     $('langField').value = lang;
     document.querySelectorAll('[data-i18n]').forEach(el => (el.textContent = t(el.dataset.i18n)));
     document.querySelectorAll('[data-i18n-ph]').forEach(el => (el.placeholder = t(el.dataset.i18nPh)));
+    document.querySelectorAll('[data-i18n-alt]').forEach(el => (el.alt = t(el.dataset.i18nAlt)));
     document.querySelectorAll('.seg button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
     renderHours();
     if (submitting) $('submitLabel').textContent = t('submitting');
